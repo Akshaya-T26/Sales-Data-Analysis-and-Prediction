@@ -1,0 +1,26 @@
+Feature,Importance
+num__Sale Price,0.6138334624678211
+num__Units Sold,0.3475222591153149
+cat__Segment_Enterprise,0.03340865721469524
+num__Month Number,0.0014152751347197559
+cat__Discount Band_High,0.0007007499643800067
+num__Manufacturing Price,0.0005366458037816468
+cat__Segment_Government,0.0004245589634730723
+cat__Segment_Small Business,0.0003233806612400056
+cat__Country_United States of America,0.0002393315740020486
+cat__Country_France,0.00022120667840280601
+num__Year,0.0002206893178240211
+cat__Discount Band_Medium,0.00022015289609375659
+cat__Discount Band_Low,0.00018752025269898017
+cat__Country_Germany,0.00016126356591931234
+cat__Product_Amarilla,0.00010480944913831255
+cat__Country_Mexico,0.00010283657498586541
+cat__Country_Canada,7.706002124023758e-05
+cat__Product_VTT,6.314917850333973e-05
+cat__Product_Paseo,5.751298335967592e-05
+cat__Product_Montana,5.538443928033948e-05
+cat__Product_Velo,5.0566698660243764e-05
+cat__Discount Band_Unknown,3.799090995535471e-05
+cat__Segment_Channel Partners,1.241831923227007e-05
+cat__Product_Carretera,1.2019954483439898e-05
+cat__Segment_Midmarket,1.109786079412926e-05

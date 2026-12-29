@@ -1,0 +1,46 @@
+
+WEEK 4 - SALES DATA ANALYSIS REPORT
+
+1. DATASET OVERVIEW
+
+Total Records: 700
+Total Columns: 17
+Start Date: 2013-09-01
+End Date: 2014-12-01
+
+2. BUSINESS METRICS
+
+Total Sales: 118,726,350.26
+Total Profit: 16,893,702.26
+Total Units Sold: 1,125,806
+Average Sales: 169,609.07
+Profit Margin: 14.23%
+
+3. KEY FINDINGS
+
+Highest Sales Segment: Government
+Highest Sales Country: United States of America
+Highest Sales Product: Paseo
+Highest Profit Segment: Government
+
+4. REGRESSION MODEL
+
+Algorithm: Random Forest Regressor
+MAE: 12,821.71
+RMSE: 26,397.93
+R2 Score: 0.9877
+
+MAE represents the average absolute prediction error.
+RMSE gives greater weight to larger prediction errors.
+R2 measures how much variation in test-set Sales is explained
+by the model. A low or negative score indicates weak predictive
+performance.
+
+5. BUSINESS RECOMMENDATIONS
+
+1. Focus on products and segments generating high sales.
+2. Compare profit and sales before planning promotions.
+3. Monitor monthly sales to identify seasonal patterns.
+4. Review country-wise performance to identify opportunities.
+5. Use model predictions as estimates, not guaranteed sales.
+
